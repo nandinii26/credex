@@ -1,4 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Credex AI Spend Audit
+
+Free audit tool for AI spend across editor subscriptions, chat assistants, and direct API usage.
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+## What it does
+
+- Persistent intake form for Cursor, Copilot, Claude, ChatGPT, Anthropic API, OpenAI API, Gemini, and Windsurf.
+- Deterministic audit engine with per-tool recommendations and monthly / annual savings.
+- Shareable public result URLs with Open Graph previews.
+- Lead capture after value is shown, with optional transactional email.
+
+## Environment Variables
+
+- `ANTHROPIC_API_KEY` - enables personalized summary generation.
+- `ANTHROPIC_API_VERSION` - optional Anthropic API version header.
+- `ANTHROPIC_MODEL` - optional Anthropic model override.
+- `RESEND_API_KEY` - optional transactional email provider key.
+- `RESEND_FROM_EMAIL` - sender address for confirmation mail.
+
+## Notes
+
+- Audit math is deterministic.
+- The AI summary is best-effort and falls back cleanly if the API is unavailable.
+- Public audit pages strip company and email data.This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 

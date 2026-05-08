@@ -1,7 +1,5 @@
+import { AuditWorkbench } from "@/components/audit-workbench";
+
 export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+  return <AuditWorkbench />;
 }
